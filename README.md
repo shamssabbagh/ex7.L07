@@ -110,7 +110,10 @@
 
 *גרף הידע של `kg-b` (`nobel.xlsx` ו-`build_nobel.py`) פתוח בדפדפן — 484 צמתים, 1,400 קשתות ו-24 קהילות.*
 
-> **הערה:** צילום המסך השלישי של שיחת ה-`Remote Control` בדפדפן (`screenshots/session-a-browser.png`, המציג את התשובה על `countries.xlsx` ותיקיית העבודה `kg-a` ללא כתובת URL, מייל או פרטי התחברות) טרם נשמר בתיקיית `screenshots/`, ולכן אינו מוטמע כאן עדיין.
+### שיחת `Remote Control` בדפדפן (`kg-a`)
+![שיחת ה-Remote Control בדפדפן המציגה את התשובה על countries.xlsx ואת תיקיית העבודה kg-a](screenshots/session-a-browser.png)
+
+*שיחת `Remote Control` בדפדפן המציגה את התשובה על `countries.xlsx` (4 גיליונות ו-772 שורות) ואת תיקיית העבודה `kg-a`.*
 
 ---
 
